@@ -1,0 +1,391 @@
+substitutions:
+  device_name: $device_name
+  buzzer_pin: "46"
+
+esphome:
+  name: ${device_name}
+
+esp32:
+  board: esp32-s3-devkitc-1
+  # framework:
+  #   type: arduino
+
+preferences:
+  # https://esphome.io/components/esphome.html?highlight=eeprom#adjusting-flash-writes
+  flash_write_interval: 15s
+
+# Logger configuration
+logger:
+  level: ${log_level}  # Default log level (INFO, DEBUG, WARN, ERROR)
+
+# --- RS485 / UART bus for your Modbus or raw RS485 devices ---
+uart:
+  id: uart_bus
+  tx_pin: GPIO17       # TXD → RS485 driver input
+  rx_pin: GPIO18       # RXD ← RS485 driver output
+  baud_rate: 9600
+  parity: NONE
+  stop_bits: 1
+
+# --- I2C Bus for TCA9554PWR IO Expansion Chip and RTC ---
+i2c:
+  sda: GPIO42  # I2C SDA
+  scl: GPIO41  # I2C SCL
+  scan: true
+  frequency: 100kHz  # Standard I2C speed for better compatibility
+
+# --- TCA9554PWR I/O Expander ---
+pca9554:
+  - id: tca9554_hub
+    address: 0x20
+
+# --- 8 Relay Outputs (via TCA9554PWR) ---
+switch:
+  - platform: gpio
+    pin:
+      pca9554: tca9554_hub
+      number: 0
+      mode: OUTPUT
+    name: "Relay 1"
+    id: relay_1
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_on:
+      - script.execute: update_relay_count
+    on_turn_off:
+      - script.execute: update_relay_count
+
+  - platform: gpio
+    pin:
+      pca9554: tca9554_hub
+      number: 1
+      mode: OUTPUT
+    name: "Relay 2"
+    id: relay_2
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_on:
+      - script.execute: update_relay_count
+    on_turn_off:
+      - script.execute: update_relay_count
+
+  - platform: gpio
+    pin:
+      pca9554: tca9554_hub
+      number: 2
+      mode: OUTPUT
+    name: "Relay 3"
+    id: relay_3
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_on:
+      - script.execute: update_relay_count
+    on_turn_off:
+      - script.execute: update_relay_count
+
+  - platform: gpio
+    pin:
+      pca9554: tca9554_hub
+      number: 3
+      mode: OUTPUT
+    name: "Relay 4"
+    id: relay_4
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_on:
+      - script.execute: update_relay_count
+    on_turn_off:
+      - script.execute: update_relay_count
+
+  - platform: gpio
+    pin:
+      pca9554: tca9554_hub
+      number: 4
+      mode: OUTPUT
+    name: "Relay 5"
+    id: relay_5
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_on:
+      - script.execute: update_relay_count
+    on_turn_off:
+      - script.execute: update_relay_count
+
+  - platform: gpio
+    pin:
+      pca9554: tca9554_hub
+      number: 5
+      mode: OUTPUT
+    name: "Relay 6"
+    id: relay_6
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_on:
+      - script.execute: update_relay_count
+    on_turn_off:
+      - script.execute: update_relay_count
+
+  - platform: gpio
+    pin:
+      pca9554: tca9554_hub
+      number: 6
+      mode: OUTPUT
+    name: "Relay 7"
+    id: relay_7
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_on:
+      - script.execute: update_relay_count
+    on_turn_off:
+      - script.execute: update_relay_count
+
+  - platform: gpio
+    pin:
+      pca9554: tca9554_hub
+      number: 7
+      mode: OUTPUT
+    name: "Relay 8"
+    id: relay_8
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+    on_turn_on:
+      - script.execute: update_relay_count
+    on_turn_off:
+      - script.execute: update_relay_count
+
+# --- 8 Digital Inputs (optocoupler isolated) ---
+binary_sensor:
+  - platform: gpio
+    pin:
+      number: GPIO4
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    name: "Digital Input 1"
+    id: input_1
+    entity_category: diagnostic
+    on_press:
+      - script.execute: update_input_count
+    on_release:
+      - script.execute: update_input_count
+
+  - platform: gpio
+    pin:
+      number: GPIO5
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    name: "Digital Input 2"
+    id: input_2
+    entity_category: diagnostic
+    on_press:
+      - script.execute: update_input_count
+    on_release:
+      - script.execute: update_input_count
+
+  - platform: gpio
+    pin:
+      number: GPIO6
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    name: "Digital Input 3"
+    id: input_3
+    entity_category: diagnostic
+    on_press:
+      - script.execute: update_input_count
+    on_release:
+      - script.execute: update_input_count
+
+  - platform: gpio
+    pin:
+      number: GPIO7
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    name: "Digital Input 4"
+    id: input_4
+    entity_category: diagnostic
+    on_press:
+      - script.execute: update_input_count
+    on_release:
+      - script.execute: update_input_count
+
+  - platform: gpio
+    pin:
+      number: GPIO8
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    name: "Digital Input 5"
+    id: input_5
+    entity_category: diagnostic
+    on_press:
+      - script.execute: update_input_count
+    on_release:
+      - script.execute: update_input_count
+
+  - platform: gpio
+    pin:
+      number: GPIO9
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    name: "Digital Input 6"
+    id: input_6
+    entity_category: diagnostic
+    on_press:
+      - script.execute: update_input_count
+    on_release:
+      - script.execute: update_input_count
+
+  - platform: gpio
+    pin:
+      number: GPIO10
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    name: "Digital Input 7"
+    id: input_7
+    entity_category: diagnostic
+    on_press:
+      - script.execute: update_input_count
+    on_release:
+      - script.execute: update_input_count
+
+  - platform: gpio
+    pin:
+      number: GPIO11
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    name: "Digital Input 8"
+    id: input_8
+    entity_category: diagnostic
+    on_press:
+      - script.execute: update_input_count
+    on_release:
+      - script.execute: update_input_count
+
+# --- Status LED (built-in) ---
+status_led:
+  pin: GPIO48
+
+# --- Sensors ---
+sensor:
+  - platform: uptime
+    name: "Uptime"
+    update_interval: 60s
+    entity_category: diagnostic
+
+  - platform: template
+    name: "Active Relays Count"
+    id: active_relays_count
+    entity_category: diagnostic
+    lambda: |-
+      int count = 0;
+      if (id(relay_1).state) count++;
+      if (id(relay_2).state) count++;
+      if (id(relay_3).state) count++;
+      if (id(relay_4).state) count++;
+      if (id(relay_5).state) count++;
+      if (id(relay_6).state) count++;
+      if (id(relay_7).state) count++;
+      if (id(relay_8).state) count++;
+      return count;
+
+  - platform: template
+    name: "Active Digital Inputs Count"
+    id: active_inputs_count
+    entity_category: diagnostic
+    lambda: |-
+      int count = 0;
+      if (id(input_1).state) count++;
+      if (id(input_2).state) count++;
+      if (id(input_3).state) count++;
+      if (id(input_4).state) count++;
+      if (id(input_5).state) count++;
+      if (id(input_6).state) count++;
+      if (id(input_7).state) count++;
+      if (id(input_8).state) count++;
+      return count;
+
+# --- Button Components for Testing ---
+button:
+  - platform: template
+    name: "Test All Relays ON"
+    entity_category: config
+    on_press:
+      - switch.turn_on: relay_1
+      - switch.turn_on: relay_2
+      - switch.turn_on: relay_3
+      - switch.turn_on: relay_4
+      - switch.turn_on: relay_5
+      - switch.turn_on: relay_6
+      - switch.turn_on: relay_7
+      - switch.turn_on: relay_8
+      # - switch.turn_on: buzzer_switch
+      - delay: 500ms
+      # - switch.turn_off: buzzer_switch
+
+  - platform: template
+    name: "Test All Relays OFF"
+    entity_category: config
+    on_press:
+      - switch.turn_off: relay_1
+      - switch.turn_off: relay_2
+      - switch.turn_off: relay_3
+      - switch.turn_off: relay_4
+      - switch.turn_off: relay_5
+      - switch.turn_off: relay_6
+      - switch.turn_off: relay_7
+      - switch.turn_off: relay_8
+      # - switch.turn_on: buzzer_switch
+      - delay: 200ms
+      # - switch.turn_off: buzzer_switch
+      - delay: 200ms
+      # - switch.turn_on: buzzer_switch
+      - delay: 200ms
+      # - switch.turn_off: buzzer_switch
+
+  - platform: restart
+    name: "Restart Device"
+    entity_category: config
+
+# --- Scripts for updating counts ---
+script:
+  - id: update_relay_count
+    then:
+      - lambda: |-
+          int count = 0;
+          if (id(relay_1).state) count++;
+          if (id(relay_2).state) count++;
+          if (id(relay_3).state) count++;
+          if (id(relay_4).state) count++;
+          if (id(relay_5).state) count++;
+          if (id(relay_6).state) count++;
+          if (id(relay_7).state) count++;
+          if (id(relay_8).state) count++;
+          id(active_relays_count).publish_state(count);
+
+  - id: update_input_count
+    then:
+      - lambda: |-
+          int count = 0;
+          if (id(input_1).state) count++;
+          if (id(input_2).state) count++;
+          if (id(input_3).state) count++;
+          if (id(input_4).state) count++;
+          if (id(input_5).state) count++;
+          if (id(input_6).state) count++;
+          if (id(input_7).state) count++;
+          if (id(input_8).state) count++;
+          id(active_inputs_count).publish_state(count);

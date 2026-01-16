@@ -1,0 +1,39 @@
+substitutions:
+  device_custom_label: "Not Set"
+  device_id: "esp"
+  device_label: "ESP"
+  label_group_weight: "90"
+
+globals:
+  - id: ${device_id}_custom_label_value
+    type: std::string
+    restore_value: true
+    initial_value: '"${device_custom_label}"'
+
+web_server:
+  sorting_groups:
+    - id: ${device_id}_custom_label_group
+      name: "Device Custom Label"
+      sorting_weight: ${label_group_weight}
+
+text:
+  - platform: template
+    id: ${device_id}_device_custom_label
+    name: "${device_label} Device Custom Label"
+    icon: "mdi:tag-text-outline"
+    optimistic: false
+    mode: text
+    lambda: |-
+      return id(${device_id}_custom_label_value);
+    set_action:
+      - globals.set:
+          id: ${device_id}_custom_label_value
+          value: !lambda "return x;"
+      - component.update: ${device_id}_device_custom_label
+      - logger.log:
+          format: "Device custom label updated to: %s"
+          args: ['x.c_str()']
+          level: INFO 
+    web_server:
+      sorting_group_id: ${device_id}_custom_label_group
+      sorting_weight: ${label_group_weight}

@@ -1,0 +1,25 @@
+substitutions:
+  device_name: "esp32-devkitv1-1"
+  esp32_board: "esp32dev"
+  log_level: "INFO"
+  device_id: "esp"
+  device_label: "ESP"
+
+
+esphome:
+  name: $device_name
+
+esp32:
+  board: $esp32_board
+  framework:
+    type: arduino
+
+logger:
+  level: $log_level # makes uart stream available in esphome logstream
+  # baud_rate: 0 # disable logging over uart
+  logs:
+    uart_script: INFO
+    sensor: INFO
+    binary_sensor: INFO
+    text_sensor: INFO
+    esp32.preferences: INFO

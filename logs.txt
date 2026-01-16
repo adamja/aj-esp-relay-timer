@@ -1,0 +1,786 @@
+[10:30:47][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:30:50][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:30:50][W][wifi:666]: Connecting to network failed
+[10:30:50][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:30:50][W][wifi:676]: Network no longer found
+[10:30:50][W][wifi:703]: Restarting adapter
+[10:30:55][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:11][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:11][W][wifi:666]: Connecting to network failed
+[10:31:11][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:11][W][wifi:676]: Network no longer found
+[10:31:16][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:16][W][wifi:666]: Connecting to network failed
+[10:31:17][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:17][W][wifi:676]: Network no longer found
+[10:31:22][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:22][W][wifi:666]: Connecting to network failed
+[10:31:22][W][wifi:703]: Restarting adapter
+[10:31:22][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:24][W][wifi:666]: Connecting to network failed
+[10:31:29][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:29][W][wifi:676]: Network no longer found
+[10:31:29][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:29][W][wifi:676]: Network no longer found
+[10:31:34][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:34][W][wifi:666]: Connecting to network failed
+[10:31:34][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:34][W][wifi:676]: Network no longer found
+[10:31:37][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:31:39][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:39][W][wifi:666]: Connecting to network failed
+[10:31:39][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:39][W][wifi:676]: Network no longer found
+[10:31:39][W][wifi:703]: Restarting adapter
+[10:31:44][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:45]Guru Meditation Error: Core  1 panic'ed (LoadProhibited). Exception was unhandled.
+
+[10:31:45]Core  1 register dump:
+[10:31:45]PC      : 0x420ea1a4  PS      : 0x00060c30  A0      : 0x8201a0cd  A1      : 0x3fcac920  
+[10:31:46]A2      : 0x00000102  A3      : 0x3fcac940  A4      : 0x00000000  A5      : 0x3fcbfebc  
+[10:31:46]A6      : 0x00000000  A7      : 0x00000000  A8      : 0x3fcbf3a4  A9      : 0x000001b4  
+[10:31:46]A10     : 0x00000001  A11     : 0x00000001  A12     : 0x00000006  A13     : 0x3fcc0c58  
+[10:31:46]A14     : 0x4037b948  A15     : 0x3fc9f5ec  SAR     : 0x00000011  EXCCAUSE: 0x0000001c  
+[10:31:46]EXCVADDR: 0x000001b4  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:31:46]Backtrace: 0x420ea1a1:0x3fcac920 0x4201a0ca:0x3fcac940 0x4201a353:0x3fcac9a0 0x42018ca4:0x3fcacbb0 0x42019d91:0x3fcacbd0 0x420e7e45:0x3fcacbf0 0x420e7f1d:0x3fcacc10 0x4201c6b7:0x3fcacc30 0x420251c6:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:31:49]ELF file SHA256: 171a88ecf
+
+[10:31:49]E (14546) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:31:49]E (14649) esp_core_dump_elf: Elf write init failed!
+[10:31:49]E (14705) esp_core_dump_common: Core dump write failed with error=-1
+[10:31:49]Rebooting...
+[10:31:49]ESP-ROM:esp32s3-20210327
+[10:31:49]Build:Mar 27 2021
+[10:31:49]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:31:49]Saved PC:0x4037e2c6
+[10:31:49]SPIWP:0xee
+[10:31:49]mode:DIO, clock div:1
+[10:31:49]load:0x3fce2820,len:0x1188
+[10:31:49]load:0x403c8700,len:0x4
+[10:31:49]load:0x403c8704,len:0xbf0
+[10:31:49]load:0x403cb700,len:0x30e4
+[10:31:49]entry 0x403c88ac
+[10:31:49]E (248) esp_core_dump_flash: No core dump partition found!
+[10:31:49]E (249) esp_core_dump_flash: No core dump partition found!
+[10:31:49][I][logger:169]: Log initialized
+[10:31:49][I][app:049]: Running through setup()
+[10:31:49][I][i2c.arduino:222]: Performing bus recovery
+[10:31:49][I][main:1134]: Relay 1 timer activated
+[10:31:49][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:49][W][component:279]: wifi set Warning flag: associating to network
+[10:31:49][W][wifi:676]: Network no longer found
+[10:31:49][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:49][W][wifi:676]: Network no longer found
+[10:31:53][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:53][W][wifi:666]: Connecting to network failed
+[10:31:53][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:53][W][wifi:676]: Network no longer found
+[10:31:58][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:58][W][wifi:666]: Connecting to network failed
+[10:31:58][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:31:58][W][wifi:676]: Network no longer found
+[10:32:03][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:03][W][wifi:666]: Connecting to network failed
+[10:32:03][W][wifi:703]: Restarting adapter
+[10:32:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:06][W][wifi:676]: Network no longer found
+[10:32:11][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:11][W][wifi:676]: Network no longer found
+[10:32:11][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:11][W][wifi:676]: Network no longer found
+[10:32:16][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:16][W][wifi:666]: Connecting to network failed
+[10:32:16][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:16][W][wifi:676]: Network no longer found
+[10:32:18][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:32:21][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:21][W][wifi:666]: Connecting to network failed
+[10:32:21][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:21][W][wifi:676]: Network no longer found
+[10:32:21][W][wifi:703]: Restarting adapter
+[10:32:26][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:27]Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+[10:32:27]Core  1 register dump:
+[10:32:27]PC      : 0x420ea0f5  PS      : 0x00060830  A0      : 0x8206330e  A1      : 0x3fcac840  
+[10:32:28]A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00060820  A5      : 0x00060823  
+[10:32:28]A6      : 0x01ffffff  A7      : 0x0000abab  A8      : 0x00000000  A9      : 0x3fcac810  
+[10:32:28]A10     : 0x00060823  A11     : 0x00000000  A12     : 0x00060820  A13     : 0x00060823  
+[10:32:28]A14     : 0x00000000  A15     : 0x0000abab  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+[10:32:28]EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:32:28]Backtrace: 0x420ea0f2:0x3fcac840 0x4206330b:0x3fcac860 0x420ea0e7:0x3fcac880 0x4204bc68:0x3fcac8a0 0x42063255:0x3fcac8c0 0x4206327d:0x3fcac8e0 0x42064001:0x3fcac920 0x4201a0f1:0x3fcac940 0x4201a353:0x3fcac9a0 0x42018ca4:0x3fcacbb0 0x42019d91:0x3fcacbd0 0x420e7e45:0x3fcacbf0 0x420e7f1d:0x3fcacc10 0x4201c6b7:0x3fcacc30 0x420251c6:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:32:33]ELF file SHA256: 171a88ecf
+
+[10:32:33]E (14686) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:32:33]E (14789) esp_core_dump_elf: Elf write init failed!
+[10:32:33]E (14845) esp_core_dump_common: Core dump write failed with error=-1
+[10:32:33]Rebooting...
+[10:32:33]ESP-ROM:esp32s3-20210327
+[10:32:33]Build:Mar 27 2021
+[10:32:33]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:32:33]Saved PC:0x40001c38
+[10:32:33]SPIWP:0xee
+[10:32:33]mode:DIO, clock div:1
+[10:32:33]load:0x3fce2820,len:0x1188
+[10:32:33]load:0x403c8700,len:0x4
+[10:32:33]load:0x403c8704,len:0xbf0
+[10:32:33]load:0x403cb700,len:0x30e4
+[10:32:33]entry 0x403c88ac
+[10:32:33]E (248) esp_core_dump_flash: No core dump partition found!
+[10:32:33]E (249) esp_core_dump_flash: No core dump partition found!
+[10:32:33][I][logger:169]: Log initialized
+[10:32:33][I][app:049]: Running through setup()
+[10:32:33][I][i2c.arduino:222]: Performing bus recovery
+[10:32:33][I][main:1134]: Relay 1 timer activated
+[10:32:33][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:33][W][component:279]: wifi set Warning flag: associating to network
+[10:32:33][W][wifi:676]: Network no longer found
+[10:32:33][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:33][W][wifi:676]: Network no longer found
+[10:32:35][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:35][W][wifi:666]: Connecting to network failed
+[10:32:35][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:35][W][wifi:676]: Network no longer found
+[10:32:40][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:40][W][wifi:666]: Connecting to network failed
+[10:32:40][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:40][W][wifi:676]: Network no longer found
+[10:32:45][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:45][W][wifi:666]: Connecting to network failed
+[10:32:45][W][wifi:703]: Restarting adapter
+[10:32:46][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:48][W][wifi:666]: Connecting to network failed
+[10:32:53][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:53][W][wifi:676]: Network no longer found
+[10:32:53][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:53][W][wifi:676]: Network no longer found
+[10:32:58][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:58][W][wifi:666]: Connecting to network failed
+[10:32:58][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:32:58][W][wifi:676]: Network no longer found
+[10:33:00][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:33:03][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:03][W][wifi:666]: Connecting to network failed
+[10:33:03][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:03][W][wifi:676]: Network no longer found
+[10:33:03][W][wifi:703]: Restarting adapter
+[10:33:08][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:09]Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+[10:33:09]Core  1 register dump:
+[10:33:09]PC      : 0x420ea0f5  PS      : 0x00060830  A0      : 0x8206330e  A1      : 0x3fcac840  
+[10:33:10]A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00060820  A5      : 0x00060823  
+[10:33:10]A6      : 0x00060023  A7      : 0x0000abab  A8      : 0x00000000  A9      : 0x3fcac810  
+[10:33:10]A10     : 0x00060823  A11     : 0x00000000  A12     : 0x00060820  A13     : 0x00060823  
+[10:33:10]A14     : 0x00000000  A15     : 0x0000abab  SAR     : 0x00000005  EXCCAUSE: 0x0000001d  
+[10:33:10]EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:33:10]Backtrace: 0x420ea0f2:0x3fcac840 0x4206330b:0x3fcac860 0x420ea0e7:0x3fcac880 0x4204bc68:0x3fcac8a0 0x42063255:0x3fcac8c0 0x4206327d:0x3fcac8e0 0x42064001:0x3fcac920 0x4201a0f1:0x3fcac940 0x4201a353:0x3fcac9a0 0x42018ca4:0x3fcacbb0 0x42019d91:0x3fcacbd0 0x420e7e45:0x3fcacbf0 0x420e7f1d:0x3fcacc10 0x4201c6b7:0x3fcacc30 0x420251c6:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:33:16]ELF file SHA256: 171a88ecf
+
+[10:33:16]E (14677) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:33:16]E (14780) esp_core_dump_elf: Elf write init failed!
+[10:33:16]E (14835) esp_core_dump_common: Core dump write failed with error=-1
+[10:33:16]Rebooting...
+[10:33:16]ESP-ROM:esp32s3-20210327
+[10:33:16]Build:Mar 27 2021
+[10:33:16]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:33:16]Saved PC:0x4037ba37
+[10:33:16]SPIWP:0xee
+[10:33:16]mode:DIO, clock div:1
+[10:33:16]load:0x3fce2820,len:0x1188
+[10:33:16]load:0x403c8700,len:0x4
+[10:33:16]load:0x403c8704,len:0xbf0
+[10:33:16]load:0x403cb700,len:0x30e4
+[10:33:16]entry 0x403c88ac
+[10:33:16]E (248) esp_core_dump_flash: No core dump partition found!
+[10:33:16]E (249) esp_core_dump_flash: No core dump partition found!
+[10:33:16][I][logger:169]: Log initialized
+[10:33:16][I][app:049]: Running through setup()
+[10:33:16][I][i2c.arduino:222]: Performing bus recovery
+[10:33:16][I][main:1134]: Relay 1 timer activated
+[10:33:16][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:16][W][component:279]: wifi set Warning flag: associating to network
+[10:33:16][W][wifi:676]: Network no longer found
+[10:33:16][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:16][W][wifi:676]: Network no longer found
+[10:33:17][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:17][W][wifi:666]: Connecting to network failed
+[10:33:17][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:17][W][wifi:676]: Network no longer found
+[10:33:22][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:22][W][wifi:666]: Connecting to network failed
+[10:33:22][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:22][W][wifi:676]: Network no longer found
+[10:33:27][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:27][W][wifi:666]: Connecting to network failed
+[10:33:27][W][wifi:703]: Restarting adapter
+[10:33:28][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:30][W][wifi:676]: Network no longer found
+[10:33:35][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:35][W][wifi:676]: Network no longer found
+[10:33:35][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:35][W][wifi:676]: Network no longer found
+[10:33:40][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:40][W][wifi:666]: Connecting to network failed
+[10:33:40][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:40][W][wifi:676]: Network no longer found
+[10:33:42][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:33:45][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:45][W][wifi:666]: Connecting to network failed
+[10:33:45][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:45][W][wifi:676]: Network no longer found
+[10:33:45][W][wifi:703]: Restarting adapter
+[10:33:50][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:51]Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+[10:33:51]Core  1 register dump:
+[10:33:51]PC      : 0x420ea0f5  PS      : 0x00060830  A0      : 0x8206330e  A1      : 0x3fcac840  
+[10:33:52]A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00060820  A5      : 0x00060823  
+[10:33:52]A6      : 0x01ffffff  A7      : 0x0000abab  A8      : 0x00000000  A9      : 0x3fcac810  
+[10:33:52]A10     : 0x00060823  A11     : 0x00000000  A12     : 0x00060820  A13     : 0x00060823  
+[10:33:52]A14     : 0x00000000  A15     : 0x0000abab  SAR     : 0x0000000a  EXCCAUSE: 0x0000001d  
+[10:33:52]EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:33:52]Backtrace: 0x420ea0f2:0x3fcac840 0x4206330b:0x3fcac860 0x420ea0e7:0x3fcac880 0x4204bc68:0x3fcac8a0 0x42063255:0x3fcac8c0 0x4206327d:0x3fcac8e0 0x42064001:0x3fcac920 0x4201a0f1:0x3fcac940 0x4201a353:0x3fcac9a0 0x42018ca4:0x3fcacbb0 0x42019d91:0x3fcacbd0 0x420e7e45:0x3fcacbf0 0x420e7f1d:0x3fcacc10 0x4201c6b7:0x3fcacc30 0x420251c6:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:33:58]ELF file SHA256: 171a88ecf
+
+[10:33:58]E (14694) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:33:58]E (14797) esp_core_dump_elf: Elf write init failed!
+[10:33:58]E (14853) esp_core_dump_common: Core dump write failed with error=-1
+[10:33:58]Rebooting...
+[10:33:58]ESP-ROM:esp32s3-20210327
+[10:33:58]Build:Mar 27 2021
+[10:33:58]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:33:58]Saved PC:0x420808f9
+[10:33:58]SPIWP:0xee
+[10:33:58]mode:DIO, clock div:1
+[10:33:58]load:0x3fce2820,len:0x1188
+[10:33:58]load:0x403c8700,len:0x4
+[10:33:58]load:0x403c8704,len:0xbf0
+[10:33:58]load:0x403cb700,len:0x30e4
+[10:33:58]entry 0x403c88ac
+[10:33:58]E (248) esp_core_dump_flash: No core dump partition found!
+[10:33:58]E (249) esp_core_dump_flash: No core dump partition found!
+[10:33:58][I][logger:169]: Log initialized
+[10:33:58][I][app:049]: Running through setup()
+[10:33:58][I][i2c.arduino:222]: Performing bus recovery
+[10:33:58][I][main:1134]: Relay 1 timer activated
+[10:33:58][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:58][W][component:279]: wifi set Warning flag: associating to network
+[10:33:58][W][wifi:676]: Network no longer found
+[10:33:58][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:59][W][wifi:676]: Network no longer found
+[10:33:59][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:33:59][W][wifi:666]: Connecting to network failed
+[10:34:00][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:00][W][wifi:676]: Network no longer found
+[10:34:05][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:05][W][wifi:666]: Connecting to network failed
+[10:34:05][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:05][W][wifi:676]: Network no longer found
+[10:34:10][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:10][W][wifi:666]: Connecting to network failed
+[10:34:10][W][wifi:703]: Restarting adapter
+[10:34:10][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:12][W][wifi:676]: Network no longer found
+[10:34:17][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:17][W][wifi:676]: Network no longer found
+[10:34:17][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:17][W][wifi:676]: Network no longer found
+[10:34:22][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:22][W][wifi:666]: Connecting to network failed
+[10:34:22][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:22][W][wifi:676]: Network no longer found
+[10:34:25][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:34:27][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:27][W][wifi:666]: Connecting to network failed
+[10:34:27][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:27][W][wifi:676]: Network no longer found
+[10:34:27][W][wifi:703]: Restarting adapter
+[10:34:32][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:33]Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+[10:34:33]Core  1 register dump:
+[10:34:33]PC      : 0x420ea0f5  PS      : 0x00060830  A0      : 0x8206330e  A1      : 0x3fcac840  
+[10:34:34]A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00060820  A5      : 0x00060823  
+[10:34:34]A6      : 0x00000000  A7      : 0x0000abab  A8      : 0x00000000  A9      : 0x3fcac810  
+[10:34:34]A10     : 0x00060823  A11     : 0x00000000  A12     : 0x00060820  A13     : 0x00060823  
+[10:34:34]A14     : 0x00000000  A15     : 0x0000abab  SAR     : 0x00000018  EXCCAUSE: 0x0000001d  
+[10:34:34]EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:34:34]Backtrace: 0x420ea0f2:0x3fcac840 0x4206330b:0x3fcac860 0x420ea0e7:0x3fcac880 0x4204bc68:0x3fcac8a0 0x42063255:0x3fcac8c0 0x4206327d:0x3fcac8e0 0x42064001:0x3fcac920 0x4201a0f1:0x3fcac940 0x4201a353:0x3fcac9a0 0x42018ca4:0x3fcacbb0 0x42019d91:0x3fcacbd0 0x420e7e45:0x3fcacbf0 0x420e7f1d:0x3fcacc10 0x4201c6b7:0x3fcacc30 0x420251c6:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:34:40]ELF file SHA256: 171a88ecf
+
+[10:34:40]E (14728) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:34:40]E (14831) esp_core_dump_elf: Elf write init failed!
+[10:34:40]E (14887) esp_core_dump_common: Core dump write failed with error=-1
+[10:34:40]Rebooting...
+[10:34:40]ESP-ROM:esp32s3-20210327
+[10:34:40]Build:Mar 27 2021
+[10:34:40]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:34:40]Saved PC:0x420808f9
+[10:34:40]SPIWP:0xee
+[10:34:40]mode:DIO, clock div:1
+[10:34:40]load:0x3fce2820,len:0x1188
+[10:34:40]load:0x403c8700,len:0x4
+[10:34:40]load:0x403c8704,len:0xbf0
+[10:34:40]load:0x403cb700,len:0x30e4
+[10:34:40]entry 0x403c88ac
+[10:34:40]E (248) esp_core_dump_flash: No core dump partition found!
+[10:34:40]E (249) esp_core_dump_flash: No core dump partition found!
+[10:34:40][I][logger:169]: Log initialized
+[10:34:40][I][app:049]: Running through setup()
+[10:34:40][I][i2c.arduino:222]: Performing bus recovery
+[10:34:40][I][main:1134]: Relay 1 timer activated
+[10:34:40][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:40][W][component:279]: wifi set Warning flag: associating to network
+[10:34:40][W][wifi:676]: Network no longer found
+[10:34:40][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:40][W][wifi:676]: Network no longer found
+[10:34:42][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:42][W][wifi:666]: Connecting to network failed
+[10:34:42][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:42][W][wifi:676]: Network no longer found
+[10:34:47][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:47][W][wifi:666]: Connecting to network failed
+[10:34:47][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:47][W][wifi:676]: Network no longer found
+[10:34:52][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:52][W][wifi:666]: Connecting to network failed
+[10:34:52][W][wifi:703]: Restarting adapter
+[10:34:52][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:54][W][wifi:666]: Connecting to network failed
+[10:34:59][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:59][W][wifi:676]: Network no longer found
+[10:34:59][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:34:59][W][wifi:676]: Network no longer found
+[10:35:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:04][W][wifi:666]: Connecting to network failed
+[10:35:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:04][W][wifi:676]: Network no longer found
+[10:35:07][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:35:09][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:09][W][wifi:666]: Connecting to network failed
+[10:35:09][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:09][W][wifi:676]: Network no longer found
+[10:35:09][W][wifi:703]: Restarting adapter
+[10:35:14][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:15]Guru Meditation Error: Core  1 panic'ed (LoadProhibited). Exception was unhandled.
+
+[10:35:15]Core  1 register dump:
+[10:35:15]PC      : 0x420ea1a4  PS      : 0x00060c30  A0      : 0x8201a0cd  A1      : 0x3fcac920  
+[10:35:16]A2      : 0x00000102  A3      : 0x3fcac940  A4      : 0x00000000  A5      : 0x3fcc1720  
+[10:35:16]A6      : 0x00000000  A7      : 0x00000000  A8      : 0x3fcbf400  A9      : 0x00000018  
+[10:35:16]A10     : 0x00000001  A11     : 0x00000001  A12     : 0x00000006  A13     : 0x3fcc0c58  
+[10:35:16]A14     : 0x4037b948  A15     : 0x3fc9f5ec  SAR     : 0x00000018  EXCCAUSE: 0x0000001c  
+[10:35:16]EXCVADDR: 0x00000018  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:35:16]Backtrace: 0x420ea1a1:0x3fcac920 0x4201a0ca:0x3fcac940 0x4201a353:0x3fcac9a0 0x42018ca4:0x3fcacbb0 0x42019d91:0x3fcacbd0 0x420e7e45:0x3fcacbf0 0x420e7f1d:0x3fcacc10 0x4201c6b7:0x3fcacc30 0x420251c6:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:35:19]ELF file SHA256: 171a88ecf
+
+[10:35:19]E (14557) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:35:19]E (14660) esp_core_dump_elf: Elf write init failed!
+[10:35:19]E (14715) esp_core_dump_common: Core dump write failed with error=-1
+[10:35:19]Rebooting...
+[10:35:19]ESP-ROM:esp32s3-20210327
+[10:35:19]Build:Mar 27 2021
+[10:35:19]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:35:19]Saved PC:0x4037e2cd
+[10:35:19]SPIWP:0xee
+[10:35:19]mode:DIO, clock div:1
+[10:35:19]load:0x3fce2820,len:0x1188
+[10:35:19]load:0x403c8700,len:0x4
+[10:35:19]load:0x403c8704,len:0xbf0
+[10:35:19]load:0x403cb700,len:0x30e4
+[10:35:19]entry 0x403c88ac
+[10:35:19]E (248) esp_core_dump_flash: No core dump partition found!
+[10:35:19]E (249) esp_core_dump_flash: No core dump partition found!
+[10:35:19][I][logger:169]: Log initialized
+[10:35:19][I][app:049]: Running through setup()
+[10:35:19][I][i2c.arduino:222]: Performing bus recovery
+[10:35:19][I][main:1134]: Relay 1 timer activated
+[10:35:19][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:19][W][component:279]: wifi set Warning flag: associating to network
+[10:35:19][W][wifi:676]: Network no longer found
+[10:35:19][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:19][W][wifi:676]: Network no longer found
+[10:35:23][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:23][W][wifi:666]: Connecting to network failed
+[10:35:23][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:23][W][wifi:676]: Network no longer found
+[10:35:28][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:28][W][wifi:666]: Connecting to network failed
+[10:35:28][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:28][W][wifi:676]: Network no longer found
+[10:35:33][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:33][W][wifi:666]: Connecting to network failed
+[10:35:33][W][wifi:703]: Restarting adapter
+[10:35:34][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:36][W][wifi:676]: Network no longer found
+[10:35:41][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:41][W][wifi:676]: Network no longer found
+[10:35:41][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:41][W][wifi:676]: Network no longer found
+[10:35:46][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:46][W][wifi:666]: Connecting to network failed
+[10:35:46][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:46][W][wifi:676]: Network no longer found
+[10:35:48][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:35:51][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:51][W][wifi:666]: Connecting to network failed
+[10:35:51][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:51][W][wifi:676]: Network no longer found
+[10:35:51][W][wifi:703]: Restarting adapter
+[10:35:56][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:35:57]Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+[10:35:57]Core  1 register dump:
+[10:35:57]PC      : 0x420ea0f5  PS      : 0x00060830  A0      : 0x8206330e  A1      : 0x3fcac840  
+[10:35:58]A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00060820  A5      : 0x00060823  
+[10:35:58]A6      : 0x00000000  A7      : 0x0000abab  A8      : 0x00000000  A9      : 0x3fcac810  
+[10:35:58]A10     : 0x00060823  A11     : 0x00000000  A12     : 0x00060820  A13     : 0x00060823  
+[10:35:58]A14     : 0x00000000  A15     : 0x0000abab  SAR     : 0x00000018  EXCCAUSE: 0x0000001d  
+[10:35:58]EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:35:58]Backtrace: 0x420ea0f2:0x3fcac840 0x4206330b:0x3fcac860 0x420ea0e7:0x3fcac880 0x4204bc68:0x3fcac8a0 0x42063255:0x3fcac8c0 0x4206327d:0x3fcac8e0 0x42064001:0x3fcac920 0x4201a0f1:0x3fcac940 0x4201a353:0x3fcac9a0 0x42018ca4:0x3fcacbb0 0x42019d91:0x3fcacbd0 0x420e7e45:0x3fcacbf0 0x420e7f1d:0x3fcacc10 0x4201c6b7:0x3fcacc30 0x420251c6:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:36:04]ELF file SHA256: 171a88ecf
+
+[10:36:04]E (14689) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:36:04]E (14792) esp_core_dump_elf: Elf write init failed!
+[10:36:04]E (14848) esp_core_dump_common: Core dump write failed with error=-1
+[10:36:04]Rebooting...
+[10:36:04]ESP-ROM:esp32s3-20210327
+[10:36:04]Build:Mar 27 2021
+[10:36:04]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:36:04]Saved PC:0x40001c38
+[10:36:04]SPIWP:0xee
+[10:36:04]mode:DIO, clock div:1
+[10:36:04]load:0x3fce2820,len:0x1188
+[10:36:04]load:0x403c8700,len:0x4
+[10:36:04]load:0x403c8704,len:0xbf0
+[10:36:04]load:0x403cb700,len:0x30e4
+[10:36:04]entry 0x403c88ac
+[10:36:04]E (248) esp_core_dump_flash: No core dump partition found!
+[10:36:04]E (249) esp_core_dump_flash: No core dump partition found!
+[10:36:04][I][logger:169]: Log initialized
+[10:36:04][E][safe_mode:089]: Boot loop detected. Proceeding
+[10:36:04][E][component:286]: safe_mode set Error flag: unspecified
+[10:36:04][I][app:049]: Running through setup()
+[10:36:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:04][W][component:279]: wifi set Warning flag: associating to network
+[10:36:04][W][wifi:676]: Network no longer found
+[10:36:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:04][W][wifi:676]: Network no longer found
+[10:36:06][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:06][W][wifi:666]: Connecting to network failed
+[10:36:06][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:06][W][wifi:676]: Network no longer found
+[10:36:11][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:11][W][wifi:666]: Connecting to network failed
+[10:36:11][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:11][W][wifi:676]: Network no longer found
+[10:36:16][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:16][W][wifi:666]: Connecting to network failed
+[10:36:16][W][wifi:703]: Restarting adapter
+[10:36:16][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:18][W][wifi:676]: Network no longer found
+[10:36:23][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:23][W][wifi:676]: Network no longer found
+[10:36:23][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:23][W][wifi:676]: Network no longer found
+[10:36:28][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:28][W][wifi:666]: Connecting to network failed
+[10:36:28][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:28][W][wifi:676]: Network no longer found
+[10:36:31][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:36:33][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:33][W][wifi:666]: Connecting to network failed
+[10:36:33][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:33][W][wifi:676]: Network no longer found
+[10:36:33][W][wifi:703]: Restarting adapter
+[10:36:38][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:41][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:36:41][W][wifi:676]: Network no longer found
+[10:36:41][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:41][W][wifi:676]: Network no longer found
+[10:36:43][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:36:46][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:46][W][wifi:666]: Connecting to network failed
+[10:36:46][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:46][W][wifi:676]: Network no longer found
+[10:36:48][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:36:51][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:51][W][wifi:666]: Connecting to network failed
+[10:36:51][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:51][W][wifi:676]: Network no longer found
+[10:36:53][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:36:56][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:56][W][wifi:666]: Connecting to network failed
+[10:36:56][W][wifi:703]: Restarting adapter
+[10:36:56][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:36:56]Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+[10:36:56]Core  1 register dump:
+[10:36:56]PC      : 0x420ea0f5  PS      : 0x00060e30  A0      : 0x8206330e  A1      : 0x3fcac790  
+[10:36:57]A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00060e20  A5      : 0x00060e23  
+[10:36:57]A6      : 0x00000000  A7      : 0x0000abab  A8      : 0x00000000  A9      : 0x3fcac760  
+[10:36:57]A10     : 0x00060e23  A11     : 0x00000000  A12     : 0x00060e20  A13     : 0x00060e23  
+[10:36:57]A14     : 0xb33fffff  A15     : 0x0000abab  SAR     : 0x0000000a  EXCCAUSE: 0x0000001d  
+[10:36:57]EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:36:57]Backtrace: 0x420ea0f2:0x3fcac790 0x4206330b:0x3fcac7b0 0x420ea0e7:0x3fcac7d0 0x4204bc68:0x3fcac7f0 0x42063255:0x3fcac810 0x4206327d:0x3fcac830 0x42064001:0x3fcac870 0x4201a0f1:0x3fcac890 0x4201a353:0x3fcac8f0 0x42018ca4:0x3fcacb00 0x42018c67:0x3fcacb20 0x42018d11:0x3fcacb50 0x42019dc1:0x3fcacb90 0x420e7e45:0x3fcacbb0 0x420e7f1d:0x3fcacbd0 0x4201c6b7:0x3fcacbf0 0x42012b43:0x3fcacc30 0x4202098f:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:37:03]ELF file SHA256: 171a88ecf
+
+[10:37:03]E (4739) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:37:03]E (4747) esp_core_dump_elf: Elf write init failed!
+[10:37:03]E (4752) esp_core_dump_common: Core dump write failed with error=-1
+[10:37:03]Rebooting...
+[10:37:03]ESP-ROM:esp32s3-20210327
+[10:37:03]Build:Mar 27 2021
+[10:37:03]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:37:03]Saved PC:0x4037bb6a
+[10:37:04]SPIWP:0xee
+[10:37:04]mode:DIO, clock div:1
+[10:37:04]load:0x3fce2820,len:0x1188
+[10:37:04]load:0x403c8700,len:0x4
+[10:37:04]load:0x403c8704,len:0xbf0
+[10:37:04]load:0x403cb700,len:0x30e4
+[10:37:04]entry 0x403c88ac
+[10:37:04]E (249) esp_core_dump_flash: No core dump partition found!
+[10:37:04]E (249) esp_core_dump_flash: No core dump partition found!
+[10:37:04][I][logger:169]: Log initialized
+[10:37:04][I][app:049]: Running through setup()
+[10:37:04][I][i2c.arduino:222]: Performing bus recovery
+[10:37:04][I][main:1134]: Relay 1 timer activated
+[10:37:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:04][W][component:279]: wifi set Warning flag: associating to network
+[10:37:04][W][wifi:676]: Network no longer found
+[10:37:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:04][W][wifi:676]: Network no longer found
+[10:37:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:04][W][wifi:666]: Connecting to network failed
+[10:37:04][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:04][W][wifi:676]: Network no longer found
+[10:37:09][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:09][W][wifi:666]: Connecting to network failed
+[10:37:09][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:09][W][wifi:676]: Network no longer found
+[10:37:14][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:14][W][wifi:666]: Connecting to network failed
+[10:37:14][W][wifi:703]: Restarting adapter
+[10:37:14][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:17][W][wifi:676]: Network no longer found
+[10:37:22][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:22][W][wifi:676]: Network no longer found
+[10:37:22][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:22][W][wifi:676]: Network no longer found
+[10:37:27][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:27][W][wifi:666]: Connecting to network failed
+[10:37:27][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:27][W][wifi:676]: Network no longer found
+[10:37:29][W][wifi_esp32:553][arduino_events]: Disconnected ssid='Galaxy S23 FE 700E' reason='Probe Request Unsuccessful'
+[10:37:32][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:32][W][wifi:666]: Connecting to network failed
+[10:37:32][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:32][W][wifi:676]: Network no longer found
+[10:37:32][W][wifi:703]: Restarting adapter
+[10:37:37][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:38]Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+[10:37:38]Core  1 register dump:
+[10:37:38]PC      : 0x420ea0f5  PS      : 0x00060830  A0      : 0x8206330e  A1      : 0x3fcac840  
+[10:37:38]A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00060820  A5      : 0x00060823  
+[10:37:38]A6      : 0x00000000  A7      : 0x0000abab  A8      : 0x00000000  A9      : 0x3fcac810  
+[10:37:38]A10     : 0x00060823  A11     : 0x00000000  A12     : 0x00060820  A13     : 0x00060823  
+[10:37:38]A14     : 0x00000000  A15     : 0x0000abab  SAR     : 0x00000003  EXCCAUSE: 0x0000001d  
+[10:37:38]EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+[10:37:38]Backtrace: 0x420ea0f2:0x3fcac840 0x4206330b:0x3fcac860 0x420ea0e7:0x3fcac880 0x4204bc68:0x3fcac8a0 0x42063255:0x3fcac8c0 0x4206327d:0x3fcac8e0 0x42064001:0x3fcac920 0x4201a0f1:0x3fcac940 0x4201a353:0x3fcac9a0 0x42018ca4:0x3fcacbb0 0x42019d91:0x3fcacbd0 0x420e7e45:0x3fcacbf0 0x420e7f1d:0x3fcacc10 0x4201c6b7:0x3fcacc30 0x420251c6:0x3fcacc70 0x4203416b:0x3fcacf60 0x4037efda:0x3fcacf80
+
+
+
+
+[10:37:44]ELF file SHA256: 171a88ecf
+
+[10:37:44]E (14692) esp_core_dump_flash: Core dump flash config is corrupted! CRC=0x7bd5c66f instead of 0x0
+[10:37:44]E (14795) esp_core_dump_elf: Elf write init failed!
+[10:37:44]E (14851) esp_core_dump_common: Core dump write failed with error=-1
+[10:37:44]Rebooting...
+[10:37:44]ESP-ROM:esp32s3-20210327
+[10:37:44]Build:Mar 27 2021
+[10:37:44]rst:0xc (RTC_SW_CPU_RST),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[10:37:44]Saved PC:0x420808f9
+[10:37:45]SPIWP:0xee
+[10:37:45]mode:DIO, clock div:1
+[10:37:45]load:0x3fce2820,len:0x1188
+[10:37:45]load:0x403c8700,len:0x4
+[10:37:45]load:0x403c8704,len:0xbf0
+[10:37:45]load:0x403cb700,len:0x30e4
+[10:37:45]entry 0x403c88ac
+[10:37:45]E (248) esp_core_dump_flash: No core dump partition found!
+[10:37:45]E (249) esp_core_dump_flash: No core dump partition found!
+[10:37:45][I][logger:169]: Log initialized
+[10:37:45][I][app:049]: Running through setup()
+[10:37:45][I][i2c.arduino:222]: Performing bus recovery
+[10:37:45][I][main:1134]: Relay 1 timer activated
+[10:37:45][I][wifi:319]: Connecting to 'Galaxy S23 FE 700E'
+[10:37:45][W][component:279]: wifi set Warning flag: associating to network
+[10:37:45][I][wifi:630]: Connected
+[10:37:45][W][component:279]: mqtt set Warning flag: unspecified
+[10:37:45][I][mqtt:269]: Connecting
+[10:37:45][I][app:091]: setup() finished successfully!
+[10:37:45][W][component:307]: wifi cleared Warning flag
+[10:37:45][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[10:37:45][I][i2c.arduino:100]: Results from bus scan:
+[10:37:45][I][i2c.arduino:106]: Found device at address 0x20
+[10:37:45][I][i2c.arduino:106]: Found device at address 0x51
+[10:37:45][W][component:307]: mqtt cleared Warning flag
+[10:37:45][I][mqtt:310]: Connected
+[10:37:45][W][component:407]: mqtt took a long time for an operation (105 ms)
+[10:37:45][W][component:408]: Components should block for at most 30 ms
+[10:37:45][W][component:407]: mqtt took a long time for an operation (135 ms)
+[10:37:45][W][component:408]: Components should block for at most 30 ms
+[10:38:39][I][safe_mode:042]: Boot seems successful; resetting boot loop counter
+[10:47:02][I][main:543]: Relay 1 timer deactivated
+[10:47:08][I][main:1134]: Relay 1 timer activated
+[11:07:36][W][mqtt:359]: Disconnected: TCP disconnected
+[11:07:36][W][component:279]: mqtt set Warning flag: unspecified
+[11:07:36][I][mqtt:269]: Connecting
+[11:07:36][I][esp-idf:000][mqtt_task]: E (1823520) mqtt_client: No PING_RESP, disconnected
+[11:07:36][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:07:51][I][i2c.arduino:100]: Results from bus scan:
+[11:07:51][I][i2c.arduino:106]: Found device at address 0x20
+[11:07:51][I][i2c.arduino:106]: Found device at address 0x51
+[11:07:51][W][component:307]: mqtt cleared Warning flag
+[11:07:51][I][mqtt:310]: Connected
+[11:07:51][W][component:407]: mqtt took a long time for an operation (74 ms)
+[11:07:51][W][component:408]: Components should block for at most 30 ms
+[11:07:51][W][component:407]: mqtt took a long time for an operation (53 ms)
+[11:07:51][W][component:408]: Components should block for at most 30 ms
+[11:07:52][W][component:407]: mqtt took a long time for an operation (95 ms)
+[11:07:52][W][component:408]: Components should block for at most 30 ms
+[11:07:53][W][component:407]: mqtt took a long time for an operation (1379 ms)
+[11:07:53][W][component:408]: Components should block for at most 30 ms
+[11:07:53][W][component:407]: mqtt took a long time for an operation (125 ms)
+[11:07:53][W][component:408]: Components should block for at most 30 ms
+[11:07:53][W][component:407]: mqtt took a long time for an operation (72 ms)
+[11:07:53][W][component:408]: Components should block for at most 30 ms
+[11:07:53][W][component:407]: mqtt took a long time for an operation (86 ms)
+[11:07:53][W][component:408]: Components should block for at most 30 ms
+[11:07:53][W][component:407]: mqtt took a long time for an operation (78 ms)
+[11:07:53][W][component:408]: Components should block for at most 30 ms
+[11:09:51][W][mqtt:359]: Disconnected: TCP disconnected
+[11:09:51][W][component:279]: mqtt set Warning flag: unspecified
+[11:09:51][I][mqtt:269]: Connecting
+[11:10:06][W][component:307]: mqtt cleared Warning flag
+[11:10:06][I][mqtt:310]: Connected
+[11:10:07][W][component:407]: mqtt took a long time for an operation (152 ms)
+[11:10:07][W][component:408]: Components should block for at most 30 ms
+[11:10:07][W][component:407]: mqtt took a long time for an operation (88 ms)
+[11:10:07][W][component:408]: Components should block for at most 30 ms
+[11:10:07][W][component:407]: mqtt took a long time for an operation (93 ms)
+[11:10:07][W][component:408]: Components should block for at most 30 ms
+[11:11:10][I][esp-idf:000][mqtt_task]: E (1958790) mqtt_client: No PING_RESP, disconnected
+[11:11:10][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:11:10][I][i2c.arduino:100]: Results from bus scan:
+[11:11:10][I][i2c.arduino:106]: Found device at address 0x20
+[11:11:10][I][i2c.arduino:106]: Found device at address 0x51
+[11:12:17][W][mqtt:359]: Disconnected: TCP disconnected
+[11:12:17][W][component:279]: mqtt set Warning flag: unspecified
+[11:12:17][I][mqtt:269]: Connecting
+[11:12:32][W][component:307]: mqtt cleared Warning flag
+[11:12:32][I][mqtt:310]: Connected
+[11:15:05][W][mqtt:359]: Disconnected: TCP disconnected
+[11:15:05][W][component:279]: mqtt set Warning flag: unspecified
+[11:15:05][I][mqtt:269]: Connecting
+[11:15:20][W][component:307]: mqtt cleared Warning flag
+[11:15:20][I][mqtt:310]: Connected
+[11:15:20][W][component:407]: mqtt took a long time for an operation (108 ms)
+[11:15:20][W][component:408]: Components should block for at most 30 ms
+[11:15:21][W][component:407]: mqtt took a long time for an operation (187 ms)
+[11:15:21][W][component:408]: Components should block for at most 30 ms
+[11:15:21][W][component:407]: mqtt took a long time for an operation (122 ms)
+[11:15:21][W][component:408]: Components should block for at most 30 ms
+[11:19:02][I][esp-idf:000][mqtt_task]: E (2104382) mqtt_client: No PING_RESP, disconnected
+[11:19:02][I][esp-idf:000][mqtt_task]: E (2272561) mqtt_client: No PING_RESP, disconnected
+[11:19:02][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:19:02][I][i2c.arduino:100]: Results from bus scan:
+[11:19:02][I][i2c.arduino:106]: Found device at address 0x20
+[11:19:02][I][i2c.arduino:106]: Found device at address 0x51
+[11:35:03][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:35:03][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:35:03][I][i2c.arduino:100]: Results from bus scan:
+[11:35:03][I][i2c.arduino:106]: Found device at address 0x20
+[11:35:03][I][i2c.arduino:106]: Found device at address 0x51
+[11:39:12][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:39:12][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:39:13][I][i2c.arduino:100]: Results from bus scan:
+[11:39:13][I][i2c.arduino:106]: Found device at address 0x20
+[11:39:13][I][i2c.arduino:106]: Found device at address 0x51
+[11:43:23][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:43:23][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:43:23][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:43:23][I][i2c.arduino:100]: Results from bus scan:
+[11:43:23][I][i2c.arduino:106]: Found device at address 0x20
+[11:43:23][I][i2c.arduino:106]: Found device at address 0x51
+[11:47:33][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:47:33][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:47:33][I][i2c.arduino:100]: Results from bus scan:
+[11:47:33][I][i2c.arduino:106]: Found device at address 0x20
+[11:47:33][I][i2c.arduino:106]: Found device at address 0x51
+[11:51:41][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:51:41][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:51:41][I][i2c.arduino:100]: Results from bus scan:
+[11:51:41][I][i2c.arduino:106]: Found device at address 0x20
+[11:51:41][I][i2c.arduino:106]: Found device at address 0x51
+[11:55:49][I][app:149]: ESPHome version 2025.7.5 compiled on Jan 16 2026, 10:24:34
+[11:55:49][I][i2c.arduino:100]: Results from bus scan:
+[11:55:49][I][i2c.arduino:106]: Found device at address 0x20
+[11:55:49][I][i2c.arduino:106]: Found device at address 0x51
+[11:57:21][W][mqtt:359]: Disconnected: TCP disconnected
+[11:57:21][W][component:279]: mqtt set Warning flag: unspecified
+[11:57:21][I][mqtt:269]: Connecting

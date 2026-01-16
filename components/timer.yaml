@@ -1,0 +1,132 @@
+# Relay Timer Component
+# Usage: Create multiple relay timers with configurable on/off intervals
+# Each timer toggles an existing relay forever with specified millisecond timing
+# 
+# Variables:
+#   relay_id: ID of the existing relay to control (e.g., relay_1)
+#   relay_name: Display name for the timer
+#   on_time_ms: Milliseconds the relay stays ON
+#   off_time_ms: Milliseconds the relay stays OFF
+#   initial_active: Initial state of the timer (true/false)
+#   sorting_group: Web server UI grouping
+
+globals:
+  - id: ${relay_id}_on_time_global
+    type: int
+    restore_value: true
+    initial_value: "${on_time_ms}"
+  
+  - id: ${relay_id}_off_time_global
+    type: int
+    restore_value: true
+    initial_value: "${off_time_ms}"
+
+switch:
+  # Active control switch
+  - platform: template
+    id: ${relay_id}_timer_active
+    name: "${relay_name} Timer Active"
+    icon: "mdi:timer"
+    restore_mode: RESTORE_DEFAULT_${"ON" if initial_active else "OFF"}
+    optimistic: true
+    web_server:
+      sorting_group_id: ${sorting_group}
+    on_turn_on:
+      - logger.log: 
+          format: "${relay_name} timer activated"
+          level: INFO
+      - script.execute: ${relay_id}_timer_script
+    on_turn_off:
+      - logger.log: 
+          format: "${relay_name} timer deactivated"
+          level: INFO
+      - script.stop: ${relay_id}_timer_script
+      - switch.turn_off: ${relay_id}
+
+script:
+  - id: ${relay_id}_timer_script
+    mode: restart
+    then:
+      - while:
+          condition:
+            switch.is_on: ${relay_id}_timer_active
+          then:
+            # Turn relay ON
+            - switch.turn_on: ${relay_id}
+            - logger.log:
+                format: "${relay_name} ON for %dms"
+                args: ['id(${relay_id}_on_time_global)']
+                level: DEBUG
+            - delay: !lambda "return id(${relay_id}_on_time_global);"
+            
+            # Check if still active before turning off
+            - if:
+                condition:
+                  switch.is_on: ${relay_id}_timer_active
+                then:
+                  # Turn relay OFF
+                  - switch.turn_off: ${relay_id}
+                  - logger.log:
+                      format: "${relay_name} OFF for %dms"
+                      args: ['id(${relay_id}_off_time_global)']
+                      level: DEBUG
+                  - delay: !lambda "return id(${relay_id}_off_time_global);"
+
+number:
+  # On time configuration
+  - platform: template
+    id: ${relay_id}_on_time
+    name: "${relay_name} On Time (ms)"
+    icon: "mdi:timer-play"
+    optimistic: true
+    min_value: 100
+    max_value: 60000
+    step: 100
+    initial_value: ${on_time_ms}
+    mode: box
+    unit_of_measurement: "ms"
+    web_server:
+      sorting_group_id: ${sorting_group}
+    set_action:
+      - globals.set:
+          id: ${relay_id}_on_time_global
+          value: !lambda 'return (int)x;'
+      - logger.log:
+          format: "${relay_name} on time set to %.0f ms"
+          args: ['x']
+          level: INFO
+      # Restart timer if active to apply new timing
+      - if:
+          condition:
+            switch.is_on: ${relay_id}_timer_active
+          then:
+            - script.execute: ${relay_id}_timer_script
+
+  # Off time configuration
+  - platform: template
+    id: ${relay_id}_off_time
+    name: "${relay_name} Off Time (ms)"
+    icon: "mdi:timer-stop"
+    optimistic: true
+    min_value: 100
+    max_value: 60000
+    step: 100
+    initial_value: ${off_time_ms}
+    mode: box
+    unit_of_measurement: "ms"
+    web_server:
+      sorting_group_id: ${sorting_group}
+    set_action:
+      - globals.set:
+          id: ${relay_id}_off_time_global
+          value: !lambda 'return (int)x;'
+      - logger.log:
+          format: "${relay_name} off time set to %.0f ms"
+          args: ['x']
+          level: INFO
+      # Restart timer if active to apply new timing
+      - if:
+          condition:
+            switch.is_on: ${relay_id}_timer_active
+          then:
+            - script.execute: ${relay_id}_timer_script

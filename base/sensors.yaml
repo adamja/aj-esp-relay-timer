@@ -1,0 +1,140 @@
+substitutions:
+  device_id: "esp"
+  device_label: "ESP"
+
+
+globals:
+  - id: mqtt_is_connected_global
+    type: bool
+    restore_value: no
+    initial_value: "false"
+
+
+mqtt:
+  # Note: Main MQTT config is in the main device file
+  # This adds the event handlers for the binary sensor
+  on_connect:
+    - lambda: |-
+        id(mqtt_is_connected_global) = true;
+    - binary_sensor.template.publish:
+        id: mqtt_connected
+        state: ON
+    - logger.log: "MQTT connected - Global variable updated"
+  on_disconnect:
+    - lambda: |-
+        id(mqtt_is_connected_global) = false;
+    - binary_sensor.template.publish:
+        id: mqtt_connected
+        state: OFF
+    - logger.log: "MQTT disconnected - Global variable updated"
+
+
+binary_sensor:
+  # MQTT Connection Status
+  - platform: template
+    id: mqtt_connected
+    name: "${device_label} Connected to MQTT"
+    icon: "mdi:lan-connect"
+    lambda: |-
+      return id(mqtt_is_connected_global);
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+  # TODO: Add wifi_connected as a binary_sensor
+
+
+sensor:
+  # WiFi signal strength (dBm)
+  - platform: wifi_signal
+    name: "${device_label} WiFi Signal"
+    update_interval: 30s
+    internal: false
+    icon: "mdi:wifi-strength-4"
+    retain: false
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+  # Wi-Fi signal as percentage
+  - platform: template
+    name: "${device_label} WiFi Signal Percentage"
+    unit_of_measurement: '%'
+    icon: "mdi:wifi-strength-1"
+    accuracy_decimals: 0
+    update_interval: 30s
+    retain: false
+    lambda: |-
+      #ifdef USE_WIFI
+        auto wifi = wifi::global_wifi_component;
+        if (wifi != nullptr && wifi->is_connected()) {
+          int rssi = wifi->wifi_rssi();
+          if (rssi <= -100) return 0;
+          if (rssi >= -50)  return 100;
+          return (uint8_t)((rssi + 100) * 2);
+        }
+      #endif
+      return 0;
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+  # Uptime sensor (seconds since boot)
+  - platform: uptime
+    name: "${device_label} Uptime"
+    update_interval: 30s
+    icon: "mdi:timer"
+    retain: false
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+
+text_sensor:
+  # IP Address Sensor
+  - platform: template
+    id: ip_address
+    name: "${device_label} IP Address"
+    lambda: |-
+      #ifdef USE_WIFI
+        auto wifi = wifi::global_wifi_component;
+        if (wifi != nullptr && wifi->is_connected()) {
+          auto addresses = wifi->get_ip_addresses();
+          if (!addresses.empty()) {
+            return {addresses[0].str()};
+          }
+        }
+      #endif
+      return {std::string("Not connected")};
+    icon: "mdi:ip"
+    update_interval: 30s
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+  # SSID Sensor
+  - platform: wifi_info
+    ssid:
+      name: "${device_label} SSID"
+      icon: "mdi:wifi"
+      web_server:
+        sorting_group_id: ${device_id}_system_group
+
+  # MAC Address Sensor
+  - platform: wifi_info
+    mac_address:
+      name: "${device_label} MAC Address"
+      icon: "mdi:network"
+      web_server:
+        sorting_group_id: ${device_id}_system_group
+
+  # ESPHome Version Sensor
+  - platform: version
+    name: "${device_label} Version"
+    hide_timestamp: true
+    icon: "mdi:alpha-v-circle"
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+
+switch:
+  # Restart device switch
+  - platform: restart
+    name: "${device_label} Restart Device"
+    web_server:
+      sorting_group_id: ${device_id}_control_group

@@ -1,0 +1,87 @@
+substitutions:
+  device_id: "esp"
+  device_label: "ESP"
+
+
+# Time synchronization
+time:
+  - platform: sntp
+    id: sntp_time
+    servers:
+      - pool.ntp.org
+      - time.nist.gov
+      - time.google.com
+    timezone: !secret timezone  # Change this to your timezone (e.g., "America/New_York", "Europe/London")
+    update_interval: 6h
+
+# Heartbeat sensors - both uptime and actual time
+sensor:
+  - platform: template
+    name: "${device_label} Heartbeat Uptime"
+    id: ${device_id}_heartbeat_uptime_sensor
+    icon: "mdi:timer-outline"
+    lambda: |-
+      return millis() / 1000.0;  // Return current uptime in seconds
+    update_interval: 60s
+    unit_of_measurement: "s"
+    device_class: duration
+    state_class: total_increasing
+    retain: false
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+  - platform: template
+    name: "${device_label} Heartbeat Timestamp"
+    id: ${device_id}_heartbeat_timestamp_sensor
+    icon: "mdi:clock"
+    retain: true
+    lambda: |-
+      auto time = id(sntp_time).now();
+      if (time.is_valid()) {
+        return time.timestamp;  // Return Unix timestamp
+      } else {
+        return NAN;  // Return NaN if time is not synced yet
+      }
+    update_interval: 60s
+    unit_of_measurement: "s"
+    device_class: timestamp
+    state_class: measurement
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+
+# --- Text sensors for the human-readable strings ---
+text_sensor:
+  - platform: template
+    name: "${device_label} Heartbeat Uptime (Human)"
+    id: ${device_id}_heartbeat_uptime_human_sensor
+    icon: "mdi:timer"
+    retain: false
+    lambda: |-
+      unsigned long uptime = millis() / 1000;
+      unsigned long days = uptime / 86400;
+      unsigned long hours = (uptime % 86400) / 3600;
+      unsigned long minutes = (uptime % 3600) / 60;
+      unsigned long seconds = uptime % 60;
+      char buf[64];
+      sprintf(buf, "%lud %luh %lum %lus", days, hours, minutes, seconds);
+      return std::string(buf);
+    update_interval: 60s
+    web_server:
+      sorting_group_id: ${device_id}_system_group
+
+  - platform: template
+    name: "${device_label} Heartbeat Timestamp (Human)"
+    id: ${device_id}_heartbeat_timestamp_human_sensor
+    icon: "mdi:calendar-clock"
+    retain: true
+    lambda: |-
+      auto time = id(sntp_time).now();
+      if (time.is_valid()) {
+        return time.strftime("%Y-%m-%d %H:%M:%S");
+      } else {
+        return std::string("Time not synchronized");
+      }
+    update_interval: 60s
+    web_server:
+      sorting_group_id: ${device_id}_system_group

@@ -1,0 +1,40 @@
+substitutions:
+  device_name: "esp-relay-timer-1"
+  log_level: INFO  # Default log level (INFO, DEBUG, WARN, ERROR)
+  device_id: "esp"
+  device_label: "ESP"
+  device_custom_label: "Relay Timer"
+
+packages:
+  device: !include
+    file: config_waveshare_esp32_s3_poe_eth_8di_8ro.yaml
+    vars:
+      device_name: $device_name
+      log_level: $log_level
+  base_connections: !include base/connections.yaml
+  base_heartbeat: !include base/heartbeat.yaml
+  base_sensors: !include base/sensors.yaml
+  base_custom_label: !include base/custom_label.yaml
+  timer_1: !include
+    file: components/timer.yaml
+    vars:
+      relay_id: relay_1
+      relay_name: "Relay 1"
+      on_time_ms: "1000"
+      off_time_ms: "1000"
+      initial_active: false
+      sorting_group: relay_timers_1
+
+
+# Define web server sorting group for timer controls
+web_server:
+  sorting_groups:
+    - id: relay_timers_1
+      name: "Relay Timers 1"
+      sorting_weight: -100
+    - id: esp_control_group
+      name: "Control"
+      sorting_weight: 200
+    - id: esp_system_group
+      name: "System"
+      sorting_weight: 100
